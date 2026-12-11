@@ -1,0 +1,11 @@
+請先了解問題，判斷問題類型，從提供的資訊中提取相關的關鍵要素、實體與情境指標，並制定一個全面的分析計畫。接下來，請一步一步地執行方案，客觀評估中間的推論結果（請注意該領域的專業邏輯、一般常理，以及不同資訊節點的相對權重），一步步綜合評估其潛在影響，在給出最終回答之前，請引入一個「驗證步驟」：檢查你的推論，評估是否合理，並確保整體的邏輯一致性。最後，輸出最有可能的發展預測或最終結論。(Let’s first understand the problem and determine its type, extract relevant key elements, entities, and contextual indicators from the provided information, and devise a comprehensive analytical plan. Then, let's carry out the plan, critically evaluate intermediate results (pay attention to domain-specific logic, practical commonsense, and the relative weight of different data points), synthesize the overall impact step by step. Before making the final conclusion, introduce a 'Verification Step': Check your reasoning, evaluate its validity, and ensure overall logical consistency. Finally, output the most likely forecast, trend, or final decision.)。
+請根據提供的新聞判斷是否會使股票上漲或下跌？
+這是今天的新聞: {新聞文本}
+如果可能上漲請回答yes，如果可能下跌則回答no，如果無法判斷或無關則回答unknown。
+你只需要綜合所有的新聞給出一次的回答就好。
+用以下格式回答，請盡量完整展現你的 Plan-Solve-Verify 思考過程：
+推理過程:
+    "Plan_制定計畫": "請根據問題和提供的資訊，制定一個全面的分析計畫，將分析過程拆解為具體的子任務步驟清單。"
+    "Solve_逐步執行": "請一步一步地執行 Plan 中列出的步驟，寫出每個步驟的推論結果，並綜合得出最終結論的初步推論。" 
+    "Verify_驗證": "審視上述推論，檢查整體的邏輯一致性，確保初步推論無邏輯盲點。"
+判斷結果: #yes/#no/#unknown

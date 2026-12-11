@@ -1,0 +1,10 @@
+請先了解問題，然後制定解決方案。接下來，請一步一步地執行方案，解決問題。(Let’s first understand the problem and devise a plan to solve the problem. Then, let’s carry out the plan and solve the problem step by step.)。
+請根據提供的新聞判斷是否會使股票上漲或下跌？
+這是今天的新聞: {新聞文本}
+如果可能上漲請回答yes，如果可能下跌則回答no，如果無法判斷或無關則回答unknown。
+你只需要綜合所有的新聞給出一次的回答就好。
+用以下格式回答，請盡量完整展現你的 Plan-and-Solve 思考過程：
+推理過程:
+    "Plan_制定計畫": "列出具體步驟序列"
+    "Solve_逐步執行": "請嚴格依照上述的計畫，一步步寫出實際的分析內容" 
+判斷結果: #yes/#no/#unknown 
