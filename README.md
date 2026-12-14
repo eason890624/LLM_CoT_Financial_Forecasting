@@ -304,6 +304,8 @@ PSV 在多數決聚合情境下取得最高年化報酬率，較買進持有策�
 
 **Research Topics:** Large Language Models, Prompt Engineering, Chain-of-Thought, Financial Forecasting, Quantitative Trading
 
+**Full Thesis:** https://hdl.handle.net/11296/u6x2jb
+
 ---
 
 ## 9. Author
